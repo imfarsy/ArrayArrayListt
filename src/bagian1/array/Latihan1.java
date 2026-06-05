@@ -23,7 +23,7 @@ public class Latihan1 {
         //ambil nama di posisi ke1
         System.out.println("Mahasiswa ke-2: " + nama[1]);   // Budi
 
-        //.length, properti bawaan array untuk tau jumlah elemenny
+        //.length, properti bawaan array untuk tau jumlah elemenny biisa juga untk hitung jumlah karakterny
         System.out.println("Jumlah nilai  : " + nilai.length);
     }
 }
